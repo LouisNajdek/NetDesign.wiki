@@ -2,4 +2,8 @@
 
 ## Labs
 
-[Lab 2-1: Subnet Design](https://github.com/LouisNajdek/NetDesign/wiki/Lab-2-1)
+[Lab 2-1: Subnet Design](https://github.com/LouisNajdek/NetDesign/wiki/Lab-2-1) - Contains VLAN configuration information
+
+[Lab 3-3](https://github.com/LouisNajdek/NetDesign/wiki/Lab-3-3-DHCP) - Contains DHCP and DHCP relay configuration information
+
+
