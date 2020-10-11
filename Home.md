@@ -6,4 +6,4 @@
 
 [Lab 3-3](https://github.com/LouisNajdek/NetDesign/wiki/Lab-3-3-DHCP) - Contains DHCP and DHCP relay configuration information
 
-
+[Lab 4-1](https://github.com/LouisNajdek/NetDesign/wiki/Lab-4-1-(DNS))
