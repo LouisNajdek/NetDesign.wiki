@@ -20,7 +20,7 @@ ip access-list extended MYACL
 
 deny tcp host 10.0.0.2 host 10.0.1.2 eq 80
 
-deny tcp 10.0.0.0 0.0.0.255 10.0.01.0 0.0.0.255 eq 23
+deny tcp 10.0.0.0 0.0.0.255 10.0.01.0 0.0.0.255 eq 23 (meaning: _permit/deny protocol source_ip wc_mask dst_ip wc_mask (port)_)
 
 permit ip any any
 
