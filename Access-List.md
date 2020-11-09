@@ -32,4 +32,4 @@ ip acess-group MYACL in
 
 ### Notes on ACL
 
-If there is no match for a statement in an access list, it will drop a packet. It defaults to deny ALL. So you need to permit any if you want that not to happen. 
+If there is no match for a statement in an access list, it will drop a packet. It defaults to deny ALL. So you need to permit any if you want that not to happen. MAKE SURE ITS IN ORDER
