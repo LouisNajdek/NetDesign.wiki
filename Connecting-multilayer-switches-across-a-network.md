@@ -1,0 +1,1 @@
+Connecting multilayer switches requires them being the same LAN/VLAN, usually being connected through a single switch. They are connected to that switch via trunked ports. 
