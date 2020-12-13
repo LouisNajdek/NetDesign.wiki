@@ -33,4 +33,6 @@ To set the ip address of a VLAN interface that would act as the VLAN's gateway, 
 You would then input the command `ip address` followed by the IP address you intend to use and the subnet mask. An example could be `ip address 10.4.6.1 255.255.255.0`
 
 
+# Helpful commands
 
+sh ip int br (show ip interface brief) will show all VLANs on a layer 3 switch
