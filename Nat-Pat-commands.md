@@ -1,4 +1,9 @@
-Router(config)#ip nat inside source static 172.16.13.8 152.16.10.3
+#Nat
+
+ Router(config)#ip nat inside source static 172.16.13.8 152.16.10.3
+
+# Pat
+
 
 Router(config)#ip nat pool final 152.16.10.4 152.16.10.4 netmask 255.255.255.0 
 
