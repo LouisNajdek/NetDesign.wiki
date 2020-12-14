@@ -6,4 +6,4 @@ In DHCP tab, create a pool with the configuration information for the VLAN the p
 
 ### DHCP Relay
 
-On the switch, configure DHCP relay by configuring the VLANS (commands described in [Lab 2-1](https://github.com/LouisNajdek/NetDesign/wiki/Lab-2-1)) and then inputting the command `ip helper-address` followed by the IP address of the DHCP server. In the case of the lab, the command looked like `ip helper-address 10.4.10.2`
+On the multi layer switch/router, configure DHCP relay by configuring the VLANS (commands described in [Lab 2-1](https://github.com/LouisNajdek/NetDesign/wiki/Lab-2-1)) and then inputting the command `ip helper-address` followed by the IP address of the DHCP server. In the case of the lab, the command looked like `ip helper-address 10.4.10.2`
