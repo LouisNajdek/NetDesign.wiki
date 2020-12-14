@@ -1,0 +1,1 @@
+Either make a VLAN and set the port to be that VLAN, or do the no switchport command and then set the ip address and subnet mask of the interface as if it were an interface on a router
